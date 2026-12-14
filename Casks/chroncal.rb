@@ -10,25 +10,25 @@ cask "chroncal" do
     end
   end
 
-  version "0.17.7"
+  version "0.17.8"
 
   on_macos do
     on_arm do
-      sha256 "cf9ce202d1e68a323689d59f7e6f54a4d8214a429cfd9155dab3eed5e46f0e50"
+      sha256 "4149164cab017aa98a5b964f67c58214fbbc14ba7c2ffeae36d58ada40f45b41"
       url "https://github.com/DouglasdeMoura/chroncal/releases/download/v#{version}/chroncal_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c5e01296c98e7d3bf0da773b35e77e95f054b14d81e675c5f49a10223c42b4e7"
+      sha256 "53067cbfa05aee7ad62daa3ed697eef1dbab49a32026f62830ec96e322770e52"
       url "https://github.com/DouglasdeMoura/chroncal/releases/download/v#{version}/chroncal_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f88fb919fbc39d07ad42f6d3fc9d252d1ad895d10f4e7f9675cf3164d239503d"
+      sha256 "6a66e0f43396d326a8e70415125f1c666b4c7bb2300d0b17e25b66f9d2765ec6"
       url "https://github.com/DouglasdeMoura/chroncal/releases/download/v#{version}/chroncal_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fb62b2919165cda2404199f0d6747781f80dbd266c87775ef77d7fa83b648056"
+      sha256 "4b03e3f6de85cec3ead12c0f1ca2541375a33b68a3dfbe24cfbf388a9a9823c5"
       url "https://github.com/DouglasdeMoura/chroncal/releases/download/v#{version}/chroncal_#{version}_linux_amd64.tar.gz"
     end
   end
